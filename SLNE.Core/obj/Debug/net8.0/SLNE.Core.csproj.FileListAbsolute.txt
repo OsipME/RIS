@@ -1,0 +1,11 @@
+D:\VSPR\SLNESolution\SLNE.Core\bin\Debug\net8.0\SLNE.Core.deps.json
+D:\VSPR\SLNESolution\SLNE.Core\bin\Debug\net8.0\SLNE.Core.dll
+D:\VSPR\SLNESolution\SLNE.Core\bin\Debug\net8.0\SLNE.Core.pdb
+D:\VSPR\SLNESolution\SLNE.Core\obj\Debug\net8.0\SLNE.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\VSPR\SLNESolution\SLNE.Core\obj\Debug\net8.0\SLNE.Core.AssemblyInfoInputs.cache
+D:\VSPR\SLNESolution\SLNE.Core\obj\Debug\net8.0\SLNE.Core.AssemblyInfo.cs
+D:\VSPR\SLNESolution\SLNE.Core\obj\Debug\net8.0\SLNE.Core.csproj.CoreCompileInputs.cache
+D:\VSPR\SLNESolution\SLNE.Core\obj\Debug\net8.0\SLNE.Core.dll
+D:\VSPR\SLNESolution\SLNE.Core\obj\Debug\net8.0\refint\SLNE.Core.dll
+D:\VSPR\SLNESolution\SLNE.Core\obj\Debug\net8.0\SLNE.Core.pdb
+D:\VSPR\SLNESolution\SLNE.Core\obj\Debug\net8.0\ref\SLNE.Core.dll

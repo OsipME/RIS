@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SLNE.Client/1.0.0": {
+        "dependencies": {
+          "SLNE.Core": "1.0.0",
+          "SLNE.Server": "1.0.0"
+        },
+        "runtime": {
+          "SLNE.Client.dll": {}
+        }
+      },
+      "SLNE.Core/1.0.0": {
+        "runtime": {
+          "SLNE.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SLNE.Server/1.0.0": {
+        "dependencies": {
+          "SLNE.Core": "1.0.0"
+        },
+        "runtime": {
+          "SLNE.Server.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SLNE.Client/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SLNE.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SLNE.Server/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
